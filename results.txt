@@ -1,0 +1,47 @@
+==================================================
+  WORLD CUP 2026 — PREDICTED WIN PROBABILITIES
+==================================================
+  Rank  Team                      Probability
+  -------------------------------------------
+  1     Spain                        27.20%  ██████████████████████████████████████████████████████
+  2     Argentina                    12.03%  ████████████████████████
+  3     France                        9.70%  ███████████████████
+  4     England                       7.89%  ███████████████
+  5     Morocco                       4.66%  █████████
+  6     Brazil                        4.14%  ████████
+  7     Colombia                      3.71%  ███████
+  8     Germany                       3.30%  ██████
+  9     Portugal                      2.91%  █████
+  10    Ecuador                       2.90%  █████
+  11    Japan                         2.68%  █████
+  12    Norway                        2.62%  █████
+  13    Netherlands                   2.53%  █████
+  14    Mexico                        1.67%  ███
+  15    Turkey                        1.62%  ███
+  16    Belgium                       1.47%  ██
+  17    Uruguay                       1.08%  ██
+  18    Croatia                       1.06%  ██
+  19    United States                 0.99%  █
+  20    Switzerland                   0.98%  █
+  21    South Korea                   0.90%  █
+  22    Australia                     0.85%  █
+  23    Iran                          0.66%  █
+  24    Senegal                       0.54%  █
+  25    Algeria                       0.46%  █
+  26    Austria                       0.28%  █
+  27    Uzbekistan                    0.27%  █
+  28    Paraguay                      0.25%  █
+  29    Canada                        0.24%  █
+  30    Panama                        0.08%  █
+  31    Scotland                      0.06%  █
+  32    Ivory Coast                   0.06%  █
+  33    Egypt                         0.05%  █
+  34    Iraq                          0.04%  █
+  35    Tunisia                       0.03%  █
+  36    Jordan                        0.02%  █
+  37    New Zealand                   0.02%  █
+  38    DR Congo                      0.02%  █
+  39    Czech Republic                0.01%  █
+  40    Sweden                        0.01%  █
+  41    Saudi Arabia                  0.01%  █
+==================================================
